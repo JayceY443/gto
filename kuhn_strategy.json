@@ -1,0 +1,245 @@
+{
+  "iteration": 2000,
+  "info_sets": {
+    "J:": {
+      "actions": [
+        {
+          "type": "CHECK",
+          "amount": 0
+        },
+        {
+          "type": "BET",
+          "amount": 1
+        }
+      ],
+      "regret_sum": {
+        "check": 2.101270307864637,
+        "bet_1": 7.070199749698781
+      },
+      "strategy_sum": {
+        "check": 520.6902342694685,
+        "bet_1": 145.97643239721484
+      }
+    },
+    "Q:c": {
+      "actions": [
+        {
+          "type": "CHECK",
+          "amount": 0
+        },
+        {
+          "type": "BET",
+          "amount": 1
+        }
+      ],
+      "regret_sum": {
+        "check": 0.12731481481481483,
+        "bet_1": -114.12182324101917
+      },
+      "strategy_sum": {
+        "check": 666.027777777766,
+        "bet_1": 0.6388888888888888
+      }
+    },
+    "J:cb": {
+      "actions": [
+        {
+          "type": "FOLD",
+          "amount": 0
+        },
+        {
+          "type": "CALL",
+          "amount": 0
+        }
+      ],
+      "regret_sum": {
+        "fold": 0.041666666666666664,
+        "call": -333.4027777777808
+      },
+      "strategy_sum": {
+        "fold": 520.6485676028019,
+        "call": 0.041666666666666664
+      }
+    },
+    "Q:b": {
+      "actions": [
+        {
+          "type": "FOLD",
+          "amount": 0
+        },
+        {
+          "type": "CALL",
+          "amount": 0
+        }
+      ],
+      "regret_sum": {
+        "fold": 4.633162698962283,
+        "call": -0.2691500745412152
+      },
+      "strategy_sum": {
+        "fold": 445.4376196279022,
+        "call": 221.22904703877595
+      }
+    },
+    "K:c": {
+      "actions": [
+        {
+          "type": "CHECK",
+          "amount": 0
+        },
+        {
+          "type": "BET",
+          "amount": 1
+        }
+      ],
+      "regret_sum": {
+        "check": -189.88937898369775,
+        "bet_1": 0.07291666666666666
+      },
+      "strategy_sum": {
+        "check": 0.3333333333333333,
+        "bet_1": 666.3333333333214
+      }
+    },
+    "K:b": {
+      "actions": [
+        {
+          "type": "FOLD",
+          "amount": 0
+        },
+        {
+          "type": "CALL",
+          "amount": 0
+        }
+      ],
+      "regret_sum": {
+        "fold": -224.10158135431476,
+        "call": 0.25
+      },
+      "strategy_sum": {
+        "fold": 0.08333333333333333,
+        "call": 666.5833333333214
+      }
+    },
+    "Q:": {
+      "actions": [
+        {
+          "type": "CHECK",
+          "amount": 0
+        },
+        {
+          "type": "BET",
+          "amount": 1
+        }
+      ],
+      "regret_sum": {
+        "check": 0.15624999999999994,
+        "bet_1": -108.07994271590873
+      },
+      "strategy_sum": {
+        "check": 666.2708333333215,
+        "bet_1": 0.3958333333333333
+      }
+    },
+    "J:c": {
+      "actions": [
+        {
+          "type": "CHECK",
+          "amount": 0
+        },
+        {
+          "type": "BET",
+          "amount": 1
+        }
+      ],
+      "regret_sum": {
+        "check": 4.188594526961905,
+        "bet_1": -1.5084253023674044
+      },
+      "strategy_sum": {
+        "check": 432.9721630290794,
+        "bet_1": 233.694503637596
+      }
+    },
+    "Q:cb": {
+      "actions": [
+        {
+          "type": "FOLD",
+          "amount": 0
+        },
+        {
+          "type": "CALL",
+          "amount": 0
+        }
+      ],
+      "regret_sum": {
+        "fold": -7.676968508463485,
+        "call": 8.192528513703135
+      },
+      "strategy_sum": {
+        "fold": 289.6407252399506,
+        "call": 376.63010809338857
+      }
+    },
+    "J:b": {
+      "actions": [
+        {
+          "type": "FOLD",
+          "amount": 0
+        },
+        {
+          "type": "CALL",
+          "amount": 0
+        }
+      ],
+      "regret_sum": {
+        "fold": 0.041666666666666664,
+        "call": -221.4314174997192
+      },
+      "strategy_sum": {
+        "fold": 666.5833333333214,
+        "call": 0.08333333333333333
+      }
+    },
+    "K:": {
+      "actions": [
+        {
+          "type": "CHECK",
+          "amount": 0
+        },
+        {
+          "type": "BET",
+          "amount": 1
+        }
+      ],
+      "regret_sum": {
+        "check": 2.819589429987813,
+        "bet_1": -2.9636139030564665
+      },
+      "strategy_sum": {
+        "check": 226.35938722277496,
+        "bet_1": 440.30727944390105
+      }
+    },
+    "K:cb": {
+      "actions": [
+        {
+          "type": "FOLD",
+          "amount": 0
+        },
+        {
+          "type": "CALL",
+          "amount": 0
+        }
+      ],
+      "regret_sum": {
+        "fold": -352.88068055729866,
+        "call": 0.25
+      },
+      "strategy_sum": {
+        "fold": 0.041666666666666664,
+        "call": 226.3177205561083
+      }
+    }
+  }
+}

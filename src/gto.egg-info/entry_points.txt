@@ -1,0 +1,3 @@
+[console_scripts]
+gto-play = gto.cli.play:main
+gto-train = gto.cli.train:main
